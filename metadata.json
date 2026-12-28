@@ -1,0 +1,6 @@
+{
+  "name": "StackNova",
+  "description": "StackNova workspace settings for profile, learning goals, academic details, accessibility, connected accounts, and subscription billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

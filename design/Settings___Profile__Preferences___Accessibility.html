@@ -1,0 +1,620 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — Profile, Preferences &amp; Accessibility — StackNova</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fe4fd4d7ff8b1757===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#3525CD',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4F46E5',
+        'light-on-primary-container': '#DAD7FF',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#86F2E4',
+        'light-on-secondary-container': '#006F66',
+        'light-tertiary': '#7E3000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A44100',
+        'light-on-tertiary-container': '#FFD2BE',
+        'light-error': '#BF0715',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000B',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#E3E0F4',
+        'light-on-surface-variant': '#464555',
+        'light-outline': '#777587',
+        'light-outline-variant': '#C7C4D8',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#C3C0FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'light-success': '#006E2D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#7FFC97',
+        'light-on-success-container': '#002109',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDCC3',
+        'light-on-warning-container': '#2F1500',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1D00A5',
+        'dark-primary-container': '#4F46E5',
+        'dark-on-primary-container': '#DAD7FF',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#29A195',
+        'dark-on-secondary-container': '#001D1A',
+        'dark-tertiary': '#FFB695',
+        'dark-on-tertiary': '#571F00',
+        'dark-tertiary-container': '#A44100',
+        'dark-on-tertiary-container': '#FFD2BE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#464555',
+        'dark-on-surface-variant': '#C7C4D8',
+        'dark-outline': '#918FA1',
+        'dark-outline-variant': '#464555',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#4D44E3',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-success': '#62DF7D',
+        'dark-on-success': '#003914',
+        'dark-success-container': '#005320',
+        'dark-on-success-container': '#7FFC97',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '4px',
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.025em', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'display-md': ['36px', { lineHeight: '40px', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.015em', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.015em', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.02em', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    dialog::backdrop { background-color: rgba(11, 28, 48, 0.45); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- Collapsible Desktop Sidebar -->
+    <aside id="app-sidebar" data-component-id="navigation-sidebar" data-component-type="navigation" data-component-variant="sidebar" class="hidden lg:flex flex-col justify-between w-64 shrink-0 min-h-screen bg-light-surface-container-low dark:bg-dark-surface-container-low border-r border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="flex flex-col gap-md p-md">
+        <div class="flex items-center justify-between px-sm py-xs">
+          <a href="../landing-desktop/StackNovaLandingDesktop.html" class="inline-flex items-center gap-sm">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0">
+              <path d="M4 15.5L12 19.5L20 15.5L12 11.5L4 15.5Z" fill="#006A61"></path>
+              <path d="M4 10.5L12 14.5L20 10.5L12 6.5L4 10.5Z" fill="#4F46E5"></path>
+              <path d="M12 2.5L16.5 4.75L12 7L7.5 4.75L12 2.5Z" fill="#3525CD"></path>
+            </svg>
+            <span data-design-text-token="title-md" class="sidebar-text font-title text-title-md text-light-on-surface dark:text-dark-on-surface">StackNova</span>
+          </a>
+          <button type="button" id="sidebar-collapse-btn" aria-label="Toggle sidebar width" class="p-xs rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dock_to_left</span>
+          </button>
+        </div>
+
+        <nav aria-label="Primary navigation" class="flex flex-col gap-xs pt-sm">
+          <div class="sidebar-text flex items-center justify-between px-sm py-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">Unified</span>
+          </div>
+
+          <a href="../explore-dashboard-desktop/StackNovaExploreDashboardDesktop.html" class="flex items-center gap-sm px-sm py-sm rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface transition-colors">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">explore</span>
+            <span data-design-text-token="label-lg" class="sidebar-text font-label text-label-lg">Explore Home</span>
+          </a>
+          <a href="../academic-dashboard/StackNovaAcademicDashboard.html" class="flex items-center gap-sm px-sm py-sm rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface transition-colors">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">school</span>
+            <span data-design-text-token="label-lg" class="sidebar-text font-label text-label-lg">Academic Home</span>
+          </a>
+          <a href="../practice-center/StackNovaPracticeCenter.html" class="flex items-center gap-sm px-sm py-sm rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface transition-colors">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">fitness_center</span>
+            <span data-design-text-token="label-lg" class="sidebar-text font-label text-label-lg">Practice</span>
+          </a>
+          <a href="../study-planner/StackNovaStudyPlanner.html" class="flex items-center gap-sm px-sm py-sm rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface transition-colors">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">event_note</span>
+            <span data-design-text-token="label-lg" class="sidebar-text font-label text-label-lg">Study Planner</span>
+          </a>
+          <a href="../progress-analytics/StackNovaProgressAnalytics.html" class="flex items-center gap-sm px-sm py-sm rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface transition-colors">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">monitoring</span>
+            <span data-design-text-token="label-lg" class="sidebar-text font-label text-label-lg">Progress</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-md border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-md">
+        <div class="sidebar-text p-md rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-xs">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Level 14</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary tabular-nums">4,820 XP</span>
+          </div>
+          <div role="progressbar" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100" aria-label="XP to Level 15" class="w-full h-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high overflow-hidden">
+            <div class="h-full bg-light-primary dark:bg-dark-primary rounded-full" style="width: 87%"></div>
+          </div>
+        </div>
+
+        <nav aria-label="Shared utilities" class="flex flex-col gap-xs">
+          <a href="../achievements-milestones/StackNovaAchievements.html" class="flex items-center gap-sm px-sm py-xs rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">emoji_events</span>
+            <span data-design-text-token="label-md" class="sidebar-text font-label text-label-md">Achievements</span>
+          </a>
+          <a href="../settings-profile/StackNovaProfileSettings.html" aria-current="page" class="flex items-center gap-sm px-sm py-xs rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-primary dark:text-dark-primary">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-md" class="sidebar-text font-label text-label-md">Settings</span>
+          </a>
+          <a href="../settings-account/StackNovaAccountConnections.html" class="flex items-center gap-sm px-sm py-xs rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">manage_accounts</span>
+            <span data-design-text-token="label-md" class="sidebar-text font-label text-label-md">Account</span>
+          </a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant px-md sm:px-lg lg:px-xl py-md flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm sm:gap-md">
+          <button type="button" aria-label="Open navigation menu" onclick="document.getElementById(&#39;mobile-nav-dialog&#39;).showModal()" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu</span>
+          </button>
+
+          <nav aria-label="Learning mode" class="inline-flex items-center p-xs rounded-sm bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <a href="../explore-dashboard-desktop/StackNovaExploreDashboardDesktop.html" class="inline-flex items-center gap-xs px-sm sm:px-md py-xs rounded-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">explore</span>
+              <span data-design-text-token="label-md" class="hidden sm:inline font-label text-label-md">Explore</span>
+            </a>
+            <a href="../academic-dashboard/StackNovaAcademicDashboard.html" class="inline-flex items-center gap-xs px-sm sm:px-md py-xs rounded-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-secondary dark:hover:text-dark-secondary transition-colors">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">school</span>
+              <span data-design-text-token="label-md" class="hidden sm:inline font-label text-label-md">Academic</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-sm">
+          <button type="button" id="theme-toggle" aria-label="Toggle color theme" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-[18px] dark:hidden" aria-hidden="true">dark_mode</span>
+            <span class="material-symbols-outlined text-[18px] hidden dark:inline-block" aria-hidden="true">light_mode</span>
+          </button>
+
+          <button type="button" class="inline-flex items-center gap-xs pl-xs pr-sm py-xs rounded-sm border border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="w-7 h-7 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center font-label text-label-sm">AL</span>
+            <span data-design-text-token="label-md" class="hidden md:inline font-label text-label-md">Ada</span>
+            <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 px-md sm:px-lg lg:px-2xl py-xl lg:py-2xl max-w-5xl w-full mx-auto flex flex-col gap-xl">
+
+        <!-- Settings Header & Cross-Screen Tabs -->
+        <div class="flex flex-col gap-lg pb-lg border-b border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-md">
+            <div class="flex flex-col gap-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">WORKSPACE SETTINGS</span>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Profile &amp; Preferences</h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Manage your identity, study goals, academic details, accessibility, and privacy.</p>
+            </div>
+            <div class="flex items-center gap-sm shrink-0">
+              <button type="button" onclick="document.getElementById(&#39;reset-confirm-dialog&#39;).showModal()" class="px-md py-sm rounded-sm border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md">Reset Defaults</button>
+              <button type="button" onclick="saveProfileSettings()" class="px-md py-sm rounded-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md">Save Changes</button>
+            </div>
+          </div>
+
+          <nav aria-label="Settings sections" class="flex flex-wrap items-center gap-xs">
+            <a href="../settings-profile/StackNovaProfileSettings.html" aria-current="page" class="px-md py-sm rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-primary dark:text-dark-primary font-label text-label-md">Profile &amp; Preferences</a>
+            <a href="../settings-account/StackNovaAccountConnections.html" class="px-md py-sm rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container font-label text-label-md">Connected Accounts &amp; Canvas</a>
+            <a href="../settings-subscription/StackNovaSubscriptionBilling.html" class="px-md py-sm rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container font-label text-label-md">Subscription &amp; Billing</a>
+          </nav>
+        </div>
+
+        <!-- Inline Status Banners (Success / Error) -->
+        <div id="save-success-banner" hidden role="status" class="p-md rounded-sm bg-light-success/10 dark:bg-dark-success/15 border border-light-success/30 dark:border-dark-success/30 flex items-center justify-between gap-md">
+          <div class="flex items-center gap-sm text-light-success dark:text-dark-success">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Profile, accessibility, and notification preferences saved.</span>
+          </div>
+          <button type="button" onclick="this.closest(&#39;#save-success-banner&#39;).hidden = true" aria-label="Dismiss notification" class="text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div id="save-error-banner" hidden role="alert" class="p-md rounded-sm bg-light-error/10 dark:bg-dark-error/15 border border-light-error/30 dark:border-dark-error/30 flex items-center justify-between gap-md">
+          <div class="flex items-center gap-sm text-light-error dark:text-dark-error">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">error</span>
+            <span id="save-error-text" data-design-text-token="label-md" class="font-label text-label-md">Please enter a full name (at least 2 characters) before saving.</span>
+          </div>
+          <button type="button" onclick="this.closest(&#39;#save-error-banner&#39;).hidden = true" aria-label="Dismiss error" class="text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- 1. Personal Profile -->
+        <section aria-labelledby="personal-profile-heading" class="p-xl rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-md pb-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center gap-md">
+              <div class="w-14 h-14 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center font-title text-title-lg shrink-0">AL</div>
+              <div>
+                <h2 id="personal-profile-heading" data-design-text-token="title-md" class="font-title text-title-md">Personal Profile</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Displayed across study groups, course workspaces, and peer reviews.</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-xs px-sm py-xs rounded-xs bg-light-success/10 dark:bg-dark-success/15 text-light-success dark:text-dark-success font-label text-label-sm self-start sm:self-center">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified</span>
+              <span>University Email Verified</span>
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+            <div class="flex flex-col gap-xs">
+              <label for="input-fullname" data-design-text-token="label-md" class="font-label text-label-md">Full Name</label>
+              <input id="input-fullname" type="text" value="Ada Lovelace" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-xs">
+              <label for="input-handle" data-design-text-token="label-md" class="font-label text-label-md">Username</label>
+              <input id="input-handle" type="text" value="@adalovelace" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-xs">
+              <label for="input-email" data-design-text-token="label-md" class="font-label text-label-md">Primary Email</label>
+              <input id="input-email" type="email" value="ada.lovelace@stanford.edu" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-xs">
+              <label for="input-timezone" data-design-text-token="label-md" class="font-label text-label-md">Timezone</label>
+              <select id="input-timezone" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md focus:border-light-primary focus:ring-0">
+                <option selected>America/Los_Angeles (PST / UTC-8)</option>
+                <option>America/New_York (EST / UTC-5)</option>
+                <option>Europe/London (GMT / UTC+0)</option>
+              </select>
+            </div>
+            <div class="md:col-span-2 flex flex-col gap-xs">
+              <label for="input-bio" data-design-text-token="label-md" class="font-label text-label-md">Short Bio</label>
+              <textarea id="input-bio" rows="2" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md focus:border-light-primary focus:ring-0">Computer Science junior focusing on distributed systems, operating systems, and applied mathematics.</textarea>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Learning Goals & Academic Information -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-xl">
+          <section aria-labelledby="goals-heading" class="p-xl rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-lg">
+            <div>
+              <h2 id="goals-heading" data-design-text-token="title-md" class="font-title text-title-md">Learning Goals</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Shapes your daily recommendations and study planner blocks.</p>
+            </div>
+
+            <div class="flex flex-col gap-md">
+              <div class="flex flex-col gap-xs">
+                <label for="select-default-mode" data-design-text-token="label-md" class="font-label text-label-md">Default Workspace Mode</label>
+                <select id="select-default-mode" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+                  <option selected>Both Explore &amp; Academic (Unified)</option>
+                  <option>Explore Mode First</option>
+                  <option>Academic Mode First</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Daily Study Target</span>
+                <div class="grid grid-cols-4 gap-xs">
+                  <button type="button" onclick="selectDailyGoal(this)" class="goal-btn py-sm rounded-sm border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-sm">15m</button>
+                  <button type="button" onclick="selectDailyGoal(this)" class="goal-btn py-sm rounded-sm border border-light-primary dark:border-dark-primary bg-light-primary/10 dark:bg-dark-primary/15 text-light-primary dark:text-dark-primary font-mono text-mono-sm">25m</button>
+                  <button type="button" onclick="selectDailyGoal(this)" class="goal-btn py-sm rounded-sm border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-sm">45m</button>
+                  <button type="button" onclick="selectDailyGoal(this)" class="goal-btn py-sm rounded-sm border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-sm">60m</button>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-xs">
+                <label for="select-cadence" data-design-text-token="label-md" class="font-label text-label-md">Weekly Cadence</label>
+                <select id="select-cadence" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+                  <option selected>4–5 days per week (Flexible rest days)</option>
+                  <option>3 days per week (Light)</option>
+                  <option>6 days per week (Exam Intensive)</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <section aria-labelledby="academic-info-heading" class="p-xl rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-lg">
+            <div class="flex items-center justify-between gap-sm">
+              <div>
+                <h2 id="academic-info-heading" data-design-text-token="title-md" class="font-title text-title-md">Academic Information</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Used for Academic semester context and syllabus alignment.</p>
+              </div>
+              <span class="px-sm py-xs rounded-xs bg-light-secondary/10 dark:bg-dark-secondary/15 text-light-secondary dark:text-dark-secondary font-label text-label-sm">Academic</span>
+            </div>
+
+            <div class="flex flex-col gap-md">
+              <div class="flex flex-col gap-xs">
+                <label for="input-university" data-design-text-token="label-md" class="font-label text-label-md">Institution</label>
+                <input id="input-university" type="text" value="Stanford University" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+                <div class="flex flex-col gap-xs">
+                  <label for="input-major" data-design-text-token="label-md" class="font-label text-label-md">Major / Track</label>
+                  <input id="input-major" type="text" value="Computer Science" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+                </div>
+                <div class="flex flex-col gap-xs">
+                  <label for="input-grad" data-design-text-token="label-md" class="font-label text-label-md">Graduation Year</label>
+                  <input id="input-grad" type="text" value="2027" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md">
+                </div>
+              </div>
+              <div class="flex flex-col gap-xs">
+                <label for="select-term" data-design-text-token="label-md" class="font-label text-label-md">Active Term</label>
+                <select id="select-term" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+                  <option selected>Spring 2026 (5 enrolled courses)</option>
+                  <option>Fall 2026 (Upcoming)</option>
+                </select>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- 3. Appearance & Accessibility -->
+        <section aria-labelledby="appearance-heading" class="p-xl rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-lg">
+          <div>
+            <h2 id="appearance-heading" data-design-text-token="title-md" class="font-title text-title-md">Appearance &amp; Accessibility</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Customize contrast, typography scale, and motion for comfortable long study sessions.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+            <div class="flex flex-col gap-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Color Theme</span>
+              <div class="grid grid-cols-3 gap-xs">
+                <button type="button" onclick="setThemeMode(&#39;light&#39;)" class="theme-choice py-sm px-sm rounded-sm border border-light-primary dark:border-dark-primary bg-light-primary/10 dark:bg-dark-primary/15 text-light-primary dark:text-dark-primary font-label text-label-sm">Light</button>
+                <button type="button" onclick="setThemeMode(&#39;dark&#39;)" class="theme-choice py-sm px-sm rounded-sm border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm">Dark</button>
+                <button type="button" onclick="setThemeMode(&#39;system&#39;)" class="theme-choice py-sm px-sm rounded-sm border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm">System</button>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-sm">
+              <label for="select-font-scale" data-design-text-token="label-md" class="font-label text-label-md">Reading Text Scale</label>
+              <select id="select-font-scale" class="px-md py-sm rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+                <option selected>Default (14px body)</option>
+                <option>Comfortable (16px body)</option>
+                <option>Large (18px body)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-md pt-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <label class="flex items-start justify-between gap-md p-md rounded-sm bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant cursor-pointer">
+              <div>
+                <span data-design-text-token="label-md" class="font-label text-label-md block">Reduced Motion</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Minimizes transitions in simulations.</span>
+              </div>
+              <input type="checkbox" checked class="mt-xs rounded-xs text-light-primary focus:ring-light-primary">
+            </label>
+
+            <label class="flex items-start justify-between gap-md p-md rounded-sm bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant cursor-pointer">
+              <div>
+                <span data-design-text-token="label-md" class="font-label text-label-md block">High-Contrast Borders</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Strengthens card and input outlines.</span>
+              </div>
+              <input type="checkbox" class="mt-xs rounded-xs text-light-primary focus:ring-light-primary">
+            </label>
+
+            <label class="flex items-start justify-between gap-md p-md rounded-sm bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant cursor-pointer">
+              <div>
+                <span data-design-text-token="label-md" class="font-label text-label-md block">Keyboard Hint Badges</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Shows shortcut keys in Practice &amp; Labs.</span>
+              </div>
+              <input type="checkbox" checked class="mt-xs rounded-xs text-light-primary focus:ring-light-primary">
+            </label>
+          </div>
+        </section>
+
+        <!-- 4. Notifications & Privacy -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-xl">
+          <section aria-labelledby="notifications-heading" class="p-xl rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-md">
+            <div>
+              <h2 id="notifications-heading" data-design-text-token="title-md" class="font-title text-title-md">Notifications</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Calm reminders without noisy streak alerts.</p>
+            </div>
+            <label class="flex items-center justify-between gap-md py-sm border-b border-light-outline-variant dark:border-dark-outline-variant cursor-pointer">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Exam &amp; assignment deadline reminders</span>
+              <input type="checkbox" checked class="rounded-xs text-light-primary">
+            </label>
+            <label class="flex items-center justify-between gap-md py-sm border-b border-light-outline-variant dark:border-dark-outline-variant cursor-pointer">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Canvas syllabus &amp; material sync updates</span>
+              <input type="checkbox" checked class="rounded-xs text-light-primary">
+            </label>
+            <label class="flex items-center justify-between gap-md py-sm cursor-pointer">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Weekly mastery &amp; revision digest</span>
+              <input type="checkbox" class="rounded-xs text-light-primary">
+            </label>
+          </section>
+
+          <section aria-labelledby="privacy-heading" class="p-xl rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-md">
+            <div>
+              <h2 id="privacy-heading" data-design-text-token="title-md" class="font-title text-title-md">Privacy &amp; Data Controls</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Control what is visible and how your study materials are used.</p>
+            </div>
+            <label class="flex items-center justify-between gap-md py-sm border-b border-light-outline-variant dark:border-dark-outline-variant cursor-pointer">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Keep uploaded academic materials private to my workspace</span>
+              <input type="checkbox" checked class="rounded-xs text-light-secondary">
+            </label>
+            <label class="flex items-center justify-between gap-md py-sm border-b border-light-outline-variant dark:border-dark-outline-variant cursor-pointer">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Hide my profile from public leaderboards</span>
+              <input type="checkbox" checked class="rounded-xs text-light-primary">
+            </label>
+            <label class="flex items-center justify-between gap-md py-sm cursor-pointer">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Allow anonymized diagnostic analytics</span>
+              <input type="checkbox" class="rounded-xs text-light-primary">
+            </label>
+          </section>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Reset Confirmation Dialog -->
+  <dialog id="reset-confirm-dialog" aria-labelledby="reset-dialog-title" class="m-auto w-full max-w-md p-0 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+    <div class="p-xl flex flex-col gap-md">
+      <h2 id="reset-dialog-title" data-design-text-token="title-lg" class="font-title text-title-lg">Reset preferences to defaults?</h2>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">This restores theme, text scale, and notification toggles to StackNova defaults. Your courses and progress are unaffected.</p>
+      <div class="flex items-center justify-end gap-sm pt-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <button type="button" onclick="this.closest(&#39;dialog&#39;).close()" class="px-md py-sm rounded-sm border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md">Cancel</button>
+        <button type="button" onclick="this.closest(&#39;dialog&#39;).close(); document.getElementById(&#39;save-success-banner&#39;).hidden = false;" class="px-md py-sm rounded-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md">Confirm Reset</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobile-nav-dialog" class="m-0 h-full max-h-full w-72 p-0 bg-light-surface-container-low dark:bg-dark-surface-container-low border-r border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+    <div class="p-md flex flex-col gap-md">
+      <div class="flex items-center justify-between px-sm py-xs">
+        <span data-design-text-token="title-md" class="font-title text-title-md">StackNova</span>
+        <button type="button" onclick="this.closest(&#39;dialog&#39;).close()" aria-label="Close menu" class="p-xs rounded-sm text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-xs">
+        <a href="../explore-dashboard-desktop/StackNovaExploreDashboardDesktop.html" class="flex items-center gap-sm px-sm py-sm rounded-sm text-light-on-surface-variant font-label text-label-lg"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">explore</span><span>Explore Home</span></a>
+        <a href="../academic-dashboard/StackNovaAcademicDashboard.html" class="flex items-center gap-sm px-sm py-sm rounded-sm text-light-on-surface-variant font-label text-label-lg"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span><span>Academic Home</span></a>
+        <a href="../settings-profile/StackNovaProfileSettings.html" aria-current="page" class="flex items-center gap-sm px-sm py-sm rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant text-light-primary dark:text-dark-primary font-label text-label-lg"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span><span>Settings</span></a>
+        <a href="../settings-account/StackNovaAccountConnections.html" class="flex items-center gap-sm px-sm py-sm rounded-sm text-light-on-surface-variant font-label text-label-lg"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">manage_accounts</span><span>Account</span></a>
+      </nav>
+    </div>
+  </dialog>
+
+  <script>
+    document.getElementById('theme-toggle').addEventListener('click', function () {
+      document.documentElement.classList.toggle('dark');
+    });
+    document.getElementById('sidebar-collapse-btn').addEventListener('click', function () {
+      var sb = document.getElementById('app-sidebar');
+      var collapsed = sb.classList.contains('w-64');
+      sb.classList.toggle('w-64', !collapsed);
+      sb.classList.toggle('w-16', collapsed);
+      document.querySelectorAll('.sidebar-text').forEach(function (el) { el.hidden = collapsed; });
+    });
+
+    function saveProfileSettings() {
+      var name = document.getElementById('input-fullname').value.trim();
+      var ok = document.getElementById('save-success-banner');
+      var err = document.getElementById('save-error-banner');
+      if (name.length < 2) {
+        ok.hidden = true;
+        err.hidden = false;
+      } else {
+        err.hidden = true;
+        ok.hidden = false;
+      }
+    }
+
+    function selectDailyGoal(btn) {
+      document.querySelectorAll('.goal-btn').forEach(function (b) {
+        b.className = 'goal-btn py-sm rounded-sm border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-sm';
+      });
+      btn.className = 'goal-btn py-sm rounded-sm border border-light-primary dark:border-dark-primary bg-light-primary/10 dark:bg-dark-primary/15 text-light-primary dark:text-dark-primary font-mono text-mono-sm';
+    }
+
+    function setThemeMode(mode) {
+      if (mode === 'dark') {
+        document.documentElement.classList.add('dark');
+      } else if (mode === 'light') {
+        document.documentElement.classList.remove('dark');
+      }
+    }
+  </script>
+
+
+</body></html>

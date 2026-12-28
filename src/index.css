@@ -1,0 +1,229 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Light Theme Colors */
+  --color-light-primary: #3525CD;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #4F46E5;
+  --color-light-on-primary-container: #DAD7FF;
+  --color-light-secondary: #006A61;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #86F2E4;
+  --color-light-on-secondary-container: #006F66;
+  --color-light-tertiary: #7E3000;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #A44100;
+  --color-light-on-tertiary-container: #FFD2BE;
+  --color-light-error: #BF0715;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000B;
+  --color-light-background: #F4F6FC;
+  --color-light-on-background: #0B1C30;
+  --color-light-surface: #F4F6FC;
+  --color-light-surface-dim: #CBDBF5;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EDF1FA;
+  --color-light-surface-container: #E3EAF7;
+  --color-light-surface-container-high: #D8E2F3;
+  --color-light-surface-container-highest: #CDDAF0;
+  --color-light-on-surface: #0B1C30;
+  --color-light-surface-variant: #E3E0F4;
+  --color-light-on-surface-variant: #464B5E;
+  --color-light-outline: #70758A;
+  --color-light-outline-variant: #D3D8E6;
+  --color-light-inverse-surface: #1A283A;
+  --color-light-inverse-on-surface: #EAF1FF;
+  --color-light-inverse-primary: #C3C0FF;
+  --color-light-success: #006E2D;
+  --color-light-on-success: #FFFFFF;
+  --color-light-success-container: #7FFC97;
+  --color-light-on-success-container: #002109;
+  --color-light-warning: #904D00;
+  --color-light-on-warning: #FFFFFF;
+  --color-light-warning-container: #FFDCC3;
+  --color-light-on-warning-container: #2F1500;
+
+  /* Dark Theme Colors */
+  --color-dark-primary: #B4B0FF;
+  --color-dark-on-primary: #140866;
+  --color-dark-primary-container: #4F46E5;
+  --color-dark-on-primary-container: #DAD7FF;
+  --color-dark-secondary: #5CE0D2;
+  --color-dark-on-secondary: #00332E;
+  --color-dark-secondary-container: #29A195;
+  --color-dark-on-secondary-container: #001D1A;
+  --color-dark-tertiary: #FFB695;
+  --color-dark-on-tertiary: #571F00;
+  --color-dark-tertiary-container: #A44100;
+  --color-dark-on-tertiary-container: #FFD2BE;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000B;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #060E1B;
+  --color-dark-on-background: #E2ECFF;
+  --color-dark-surface: #060E1B;
+  --color-dark-surface-dim: #040A14;
+  --color-dark-surface-bright: #1F3047;
+  --color-dark-surface-container-lowest: #081222;
+  --color-dark-surface-container-low: #0C182B;
+  --color-dark-surface-container: #122138;
+  --color-dark-surface-container-high: #1A2C46;
+  --color-dark-surface-container-highest: #233754;
+  --color-dark-on-surface: #E2ECFF;
+  --color-dark-surface-variant: #2D3B54;
+  --color-dark-on-surface-variant: #A7B4CB;
+  --color-dark-outline: #7987A1;
+  --color-dark-outline-variant: #26354E;
+  --color-dark-inverse-surface: #E2ECFF;
+  --color-dark-inverse-on-surface: #1A283A;
+  --color-dark-inverse-primary: #4D44E3;
+  --color-dark-success: #5EE082;
+  --color-dark-on-success: #003914;
+  --color-dark-success-container: #005320;
+  --color-dark-on-success-container: #7FFC97;
+  --color-dark-warning: #FFB77D;
+  --color-dark-on-warning: #4D2600;
+  --color-dark-warning-container: #6E3900;
+  --color-dark-on-warning-container: #FFDCC3;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-headline: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-title: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii */
+  --radius-xs: 5px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* Live Reading Text Scale accessibility setting */
+  html[data-font-scale="default"] {
+    font-size: 16px;
+  }
+  html[data-font-scale="comfortable"] {
+    font-size: 17.5px;
+  }
+  html[data-font-scale="large"] {
+    font-size: 19px;
+  }
+
+  /* Live High-Contrast Borders accessibility setting */
+  html.high-contrast-borders {
+    --color-light-outline-variant: #6B7280;
+    --color-dark-outline-variant: #8B9BB5;
+  }
+
+  /* Live Reduced Motion accessibility setting */
+  html.reduce-motion *,
+  html.reduce-motion *::before,
+  html.reduce-motion *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-light-primary);
+    outline-offset: 2px;
+  }
+  .dark :focus-visible {
+    outline-color: var(--color-dark-primary);
+  }
+}
+
+/* Tactile elevation cards */
+.sn-card {
+  background: var(--color-light-surface-container-lowest);
+  border: 1px solid var(--color-light-outline-variant);
+  box-shadow: 0 1px 2px rgba(11, 28, 48, 0.03), 0 10px 28px -18px rgba(11, 28, 48, 0.14);
+}
+.dark .sn-card {
+  background: var(--color-dark-surface-container-low);
+  border: 1px solid var(--color-dark-outline-variant);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 14px 32px -18px rgba(0, 0, 0, 0.65);
+}
+
+/* Subtle atmospheric workspace background */
+.sn-canvas {
+  background-image:
+    radial-gradient(64rem 34rem at 12% -10%, rgba(53, 37, 205, 0.065), transparent 60%),
+    radial-gradient(50rem 28rem at 92% 0%, rgba(0, 106, 97, 0.055), transparent 55%);
+}
+.dark .sn-canvas {
+  background-image:
+    radial-gradient(64rem 34rem at 12% -10%, rgba(99, 102, 241, 0.13), transparent 60%),
+    radial-gradient(50rem 28rem at 92% 0%, rgba(45, 212, 191, 0.08), transparent 55%);
+}
+
+dialog::backdrop {
+  background-color: rgba(6, 14, 27, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+@keyframes viewEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes barSlideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 16px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+@keyframes toastSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.view-enter {
+  animation: viewEnter 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bar-enter {
+  animation: barSlideUp 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-banner-in {
+  animation: toastSlideIn 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
